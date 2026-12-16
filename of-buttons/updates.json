@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "of-buttons@extension.com": {
+      "updates": [
+        {
+          "version": "1.4",
+          "update_link": "https://github.com/SrAnon88/extensions-releases/releases/download/of-buttons-v1.4/of-buttons-1.4.xpi"
+        }
+      ]
+    }
+  }
+}
