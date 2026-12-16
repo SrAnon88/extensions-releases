@@ -5,6 +5,10 @@
         {
           "version": "1.4",
           "update_link": "https://github.com/SrAnon88/extensions-releases/releases/download/of-buttons-v1.4/of-buttons-1.4.xpi"
+        },
+        {
+          "version": "1.5",
+          "update_link": "https://github.com/SrAnon88/extensions-releases/releases/download/of-buttons-v1.5/of-buttons-1.5.xpi"
         }
       ]
     }
